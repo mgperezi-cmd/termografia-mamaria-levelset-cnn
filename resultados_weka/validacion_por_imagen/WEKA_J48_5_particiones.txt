@@ -1,0 +1,58 @@
+
+Time taken to test model on training data: 1.42 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances        1023               99.6105 %
+Incorrectly Classified Instances         4                0.3895 %
+Kappa statistic                          0.9917
+Mean absolute error                      0.0075
+Root mean squared error                  0.0614
+Relative absolute error                  1.6143 %
+Root relative squared error             12.7062 %
+Total Number of Instances             1027     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.998    0.008    0.995      0.998    0.997      0.992    0.998     0.997     Anormal
+                 0.992    0.002    0.997      0.992    0.995      0.992    0.998     0.997     Normal
+Weighted Avg.    0.996    0.006    0.996      0.996    0.996      0.992    0.998     0.997     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 644   1 |   a = Anormal
+   3 379 |   b = Normal
+
+Time taken to perform cross-validation: 13.4 seconds
+
+
+=== Stratified cross-validation ===
+
+Correctly Classified Instances         976               95.0341 %
+Incorrectly Classified Instances        51                4.9659 %
+Kappa statistic                          0.8939
+Mean absolute error                      0.0531
+Root mean squared error                  0.221 
+Relative absolute error                 11.3709 %
+Root relative squared error             45.7239 %
+Total Number of Instances             1027     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.958    0.063    0.963      0.958    0.960      0.894    0.945     0.946     Anormal
+                 0.937    0.042    0.930      0.937    0.934      0.894    0.945     0.905     Normal
+Weighted Avg.    0.950    0.055    0.950      0.950    0.950      0.894    0.945     0.931     
+
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 618  27 |   a = Anormal
+  24 358 |   b = Normal
+
